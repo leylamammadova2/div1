@@ -1,0 +1,51 @@
+body{
+    background-color: blueviolet;
+}
+
+
+
+.mainbox{
+    background-color: white;
+    border: 1px solid red;
+    width: 700px;
+    height: 500px;
+    border-radius: 15px;
+    margin: auto;
+    margin-top: 50px;
+    padding: 10px;
+    color: white;
+    
+}
+
+
+.bgred{
+    background-color: red;
+
+}
+
+
+.bgblue{
+    background-color: blue;
+
+}
+
+.w450{
+    width: 450px;
+
+}
+
+.w650{
+    width: 650px;
+}
+
+.w600{
+    width: 600px;
+}
+
+.w300{
+    width: 300px;
+}
+
+p{
+    padding: 5px;
+}
